@@ -25,6 +25,6 @@ Placeholder
 Depend
 - PlaceholderAPI
 - Server type: Paper or Paper's fork (Paper, Purpur,....)
-- Java 21
+- Java 17
 
 ### [Discord Support](https://discord.gg/r5ejaPSjku)
