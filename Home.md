@@ -1,5 +1,8 @@
 ### **This plugin has nothing to do with Fearful Denizen's Dungeons**
 
+You can check example Dungeon here: 
+https://github.com/VoChiDanh/Dungeons/tree/master/ExampleDungeon
+
 Commands
 ```
 /Dungeons reload - Reload Dungeons
